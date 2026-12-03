@@ -1,0 +1,50 @@
+{
+  "bibliographic_record": {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "https://goldisle.org/publications/sovereign-agent/#book",
+    "url": "https://goldisle.org/publications/sovereign-agent/",
+    "name": "主权智能体：从数字存在到智能体文明",
+    "alternateName": "Sovereign Agent: From Digital Existence to Agent Civilization",
+    "author": {
+      "@type": "Person",
+      "name": "Evan Bei",
+      "url": "https://evanbei.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Goldisle Publishing",
+      "url": "https://goldisle.org/"
+    },
+    "isbn": "978-1-918147-01-8",
+    "bookEdition": "First Edition",
+    "bookFormat": "https://schema.org/EBook",
+    "numberOfPages": 715,
+    "inLanguage": [
+      "zh",
+      "en"
+    ],
+    "image": "https://goldisle.org/publications/sovereign-agent/cover.png",
+    "copyrightYear": 2026,
+    "copyrightHolder": {
+      "@type": "Person",
+      "name": "Xiaojun Yin (Evan Bei)"
+    },
+    "description": "An interdisciplinary research monograph on Sovereign Agents, exploring digital existence, trust, agent sovereignty, autonomous economies and the emergence of agent civilization."
+  },
+  "product_code": "SA-BOOK-D01",
+  "format": "PDF",
+  "chapters": 32,
+  "appendices": 8,
+  "research_figures": 72,
+  "tables": 58,
+  "planned_publication_date": "2026-12-03",
+  "publication_status": "PRE_RELEASE",
+  "commercial_operator": "NEW ENERGY TECHNOLOGY LIMITED",
+  "company_number": "14871926",
+  "currency": "GBP",
+  "price_minor": 2999,
+  "checkout_enabled": false,
+  "public_pdf_access": false,
+  "purchase_endpoint": null
+}
