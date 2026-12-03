@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
@@ -22,7 +23,7 @@
     <priority>0.7</priority>
   </url>
 
-   <!-- 四大 Region -->
+  <!-- 四大 Region -->
   <url>
     <loc>https://goldisle.org/sea</loc>
     <changefreq>monthly</changefreq>
@@ -47,34 +48,59 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Nodes（代表作品 / 核心节点） -->
-
-  <!-- North London Region Nodes -->
+  <!-- Nodes -->
   <url>
     <loc>https://goldisle.org/north-london/above-ally-pally</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
-  <!-- 更多 Region 节点可按此模板补充 -->
-
-  <!-- 示例结构（如果存在） -->
-  <!--
+  <!-- Digital Assets -->
   <url>
-    <loc>https://goldisle.org/sea/[node-name]</loc>
+    <loc>https://goldisle.org/isletoken/</loc>
+  </url>
+
+  <url>
+    <loc>https://goldisle.org/larc/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Goldisle Publishing -->
+  <url>
+    <loc>https://goldisle.org/publishing/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Official Publications Catalogue -->
+  <url>
+    <loc>https://goldisle.org/publications/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Sovereign Agent -->
+  <url>
+    <loc>https://goldisle.org/publications/sovereign-agent/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Breath as Event -->
+  <url>
+    <loc>https://goldisle.org/publications/breath-as-event/</loc>
     <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Sound as Event Series -->
+  <url>
+    <loc>https://goldisle.org/series/sound-as-event/</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  -->
 
-<url>
-  <loc>https://goldisle.org/isletoken/</loc>  
-</url>  
-
-<url>
-  <loc>https://goldisle.org/larc/</loc>
-  <changefreq>monthly</changefreq>
-  <priority>0.6</priority>
-</url>
-  
 </urlset>
