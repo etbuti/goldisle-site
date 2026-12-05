@@ -30,7 +30,15 @@
       "@type": "Person",
       "name": "Xiaojun Yin (Evan Bei)"
     },
-    "description": "An interdisciplinary research monograph on Sovereign Agents, exploring digital existence, trust, agent sovereignty, autonomous economies and the emergence of agent civilization."
+    "description": "An interdisciplinary research monograph on Sovereign Agents, exploring digital existence, trust, agent sovereignty, autonomous economies and the emergence of agent civilization.",
+    "datePublished": "2026-12-05",
+    "offers": {
+      "@type": "Offer",
+      "url": "https://publishing.goldisle.org/",
+      "price": "29.99",
+      "priceCurrency": "GBP",
+      "availability": "https://schema.org/InStock"
+    }
   },
   "product_code": "SA-BOOK-D01",
   "format": "PDF",
@@ -39,12 +47,13 @@
   "research_figures": 72,
   "tables": 58,
   "planned_publication_date": "2026-12-03",
-  "publication_status": "PRE_RELEASE",
+  "publication_status": "PUBLISHED",
   "commercial_operator": "NEW ENERGY TECHNOLOGY LIMITED",
   "company_number": "14871926",
   "currency": "GBP",
   "price_minor": 2999,
-  "checkout_enabled": false,
+  "checkout_enabled": true,
   "public_pdf_access": false,
-  "purchase_endpoint": null
+  "purchase_endpoint": "https://publishing.goldisle.org/",
+  "publication_date": "2026-12-05"
 }
